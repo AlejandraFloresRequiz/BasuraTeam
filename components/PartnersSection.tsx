@@ -1,10 +1,15 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import CoinLogo from './CoinLogo';
 
 export default function PartnersSection() {
   const [selectedPartner, setSelectedPartner] = useState<any>(null);
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   const partners = [
     { 
@@ -330,24 +335,27 @@ export default function PartnersSection() {
               </p>
               
               {/* Social Media Icons - Beautiful design */}
-              <div className="flex justify-center md:justify-start space-x-4 animate-fadeInUp delay-400">
-                <a 
+              <div className="flex justify-center md:justify-start space-x-4 animate-fadeInUp delay-400" suppressHydrationWarning>
+                <a
                   href="mailto:recycoin@gmail.com"
                   className="group w-12 h-12 bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-xl flex items-center justify-center text-white hover:shadow-lg transition-all duration-300 hover:scale-110 hover:-translate-y-1"
+                  suppressHydrationWarning
                 >
                   <span className="text-xl">📧</span>
                 </a>
-                <a 
+                <a
                   href="https://wa.me/59165303314"
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="group w-12 h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center text-white hover:shadow-lg transition-all duration-300 hover:scale-110 hover:-translate-y-1"
+                  suppressHydrationWarning
                 >
                   <span className="text-xl">📍</span>
                 </a>
-                <div className="group w-12 h-12 bg-gradient-to-br from-emerald-600 to-emerald-700 rounded-xl flex items-center justify-center text-white hover:shadow-lg transition-all duration-300 hover:scale-110 hover:-translate-y-1 cursor-pointer">
+                <div className="group w-12 h-12 bg-gradient-to-br from-emerald-600 to-emerald-700 rounded-xl flex items-center justify-center text-white hover:shadow-lg transition-all duration-300 hover:scale-110 hover:-translate-y-1 cursor-pointer" suppressHydrationWarning>
                   <span className="text-xl">🌐</span>
                 </div>
-                <div className="group w-12 h-12 bg-gradient-to-br from-amber-600 to-amber-700 rounded-xl flex items-center justify-center text-white hover:shadow-lg transition-all duration-300 hover:scale-110 hover:-translate-y-1 cursor-pointer">
+                <div className="group w-12 h-12 bg-gradient-to-br from-amber-600 to-amber-700 rounded-xl flex items-center justify-center text-white hover:shadow-lg transition-all duration-300 hover:scale-110 hover:-translate-y-1 cursor-pointer" suppressHydrationWarning>
                   <span className="text-xl">📸</span>
                 </div>
               </div>

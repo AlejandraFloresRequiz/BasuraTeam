@@ -38,11 +38,11 @@ curl http://localhost:26658/status
 Si todo está bien, verás información del nodo sincronizado en la red Mammoth.
 
 # segundo repositorio :
-(https://github.com/Estemen123/HacktonCochablock)
+(https://github.com/j3tjet/Recycoin_front2)
 # contrato de token:
-https://eth-sepolia.blockscout.com/address/0x318bfE4910Bd7d2554F7354c1311E924B36B6A1e?tab=read_write_contract
+https://sepolia.etherscan.io/address/0x42047a5ba9646edd4195bc3fd22aeba0d039be4d
 
-https://github.com/j3tjet/civecoin
+https://github.com/j3tjet/Recycoin_contrato
 
 # Instalar dependencias del proyecto en ambos repositorios
 npm i
