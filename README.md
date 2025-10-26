@@ -45,4 +45,4 @@ https://sepolia.etherscan.io/address/0x42047a5ba9646edd4195bc3fd22aeba0d039be4d
 https://github.com/j3tjet/Recycoin_contrato
 
 # Instalar dependencias del proyecto en ambos repositorios
-npm i
+npm i# front2basura
